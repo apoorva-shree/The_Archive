@@ -173,27 +173,31 @@ These rules make the application more than a digital catalogue: they form the fo
 ---
 
 ## 4. Technology Stack
+## 4. Technology Stack
 
-The project deliberately uses fundamental web technologies instead of relying on frameworks, keeping the implementation transparent and demonstrating an understanding of core web development concepts.
+The Archive uses modern web technologies to provide a responsive library management system with secure authentication, database connectivity, and efficient book circulation.
 
 | Layer | Technology | Purpose |
 |---|---|---|
 | Frontend | HTML5 | Semantic page structure and forms |
 | Styling | CSS3 | Responsive layouts, Grid, Flexbox, and UI design |
-| Backend | Core PHP | Application logic, authentication, and request processing |
-| Database | MySQL / MariaDB | Relational data storage and management |
-| Database Interface | MySQLi | Prepared statements and database operations |
-| Server | Apache | Local web server |
-| Development Environment | XAMPP | Local PHP and MySQL environment |
+| Backend Runtime | Node.js | Server-side application execution |
+| Backend Framework | Express.js | Routing and application logic |
+| Database | MySQL | Relational data storage and management |
+| Database Driver | MySQL2 | Database connectivity and queries |
+| Authentication | Express Session | User session management |
+| Password Security | bcryptjs | Password hashing |
+| File Uploads | Multer | Handling uploaded files |
+| Environment Configuration | dotenv | Managing environment variables |
 | Version Control | Git & GitHub | Source code management |
 
-**Design philosophy:**
-- No Bootstrap or Tailwind dependencies.
-- No external frontend frameworks.
-- No unnecessary backend frameworks.
-- Native CSS and PHP implementation.
-- No external CDN or remote font dependencies.
-- Inline SVG assets for interface icons.
+**Design Philosophy:**
+- Simple and maintainable project structure.
+- Modular backend using Express.js.
+- Responsive frontend using HTML and CSS.
+- Secure password handling and session management.
+- Relational database design using MySQL.
+- Environment-based configuration for sensitive settings.
 
 ---
 
