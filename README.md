@@ -766,6 +766,66 @@ New students can also register through the public registration page.
 
 ---
 
+## Quick Start – Running Locally
+
+Follow these steps to set up and run The Archive on your local machine.
+
+### Prerequisites
+
+Before starting, make sure you have installed:
+
+- Node.js
+- npm (Node Package Manager)
+- MySQL Server
+- Git
+
+### Installation Steps
+
+**1. Clone the Repository**
+
+```bash
+git clone https://github.com/apoorva-shree/The_Archive.git
+cd The_Archive
+```
+
+**2. Install Dependencies**
+
+Install the required project dependencies:
+
+```bash
+npm install
+```
+
+**3. Configure Environment Variables**
+
+Create a `.env` file in the project root directory.
+
+Use the `.env.example` file as a reference and configure the required database credentials and environment settings.
+
+**4. Set Up the Database**
+
+- Start your MySQL Server.
+- Create the database using the name specified in the project's database configuration.
+- Import the provided `database.sql` file into the database.
+
+**5. Start the Application**
+
+Run the start command configured in `package.json`.
+
+For example, if the project defines a start script:
+
+```bash
+npm start
+```
+
+**6. Open the Application**
+
+Open your browser and visit the local address configured in `server.js`.
+
+The application should now be running locally.
+
+**Note:** Make sure the MySQL server is running and the database credentials are correctly configured in the `.env` file before starting the application.
+
 ## 12. Technical Highlights
 
 The following implementation decisions demonstrate the engineering considerations behind the project.
